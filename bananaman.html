@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Banana Man</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a id="indexbutton" href="index.html">&larr; How to play</a>
+    <h1>Super Banana Man</h1>
+
+    <div id="top">
+        <span id="carrots">Carrots: 0</span>
+        <button id="tryagainbutton">Try Again</button>
+    </div>
+
+    <div id="game">
+        <div id="bananaman"></div>
+        <div class="platform"></div>
+
+        <div class="platform" style="left: 130px; top: 390px; width: 310px; height: 60px;"></div>
+        <div class="platform" style="left: 450px; top: 320px; width: 200px; height: 20px;"></div>
+        <div class="platform" style="left: 300px; top: 240px; width: 200px; height: 20px;"></div>
+        <div class="platform" style="left: 150px; top: 180px; width: 160px; height: 20px;"></div>
+        <div class="platform" style="left: 330px; top: 100px; width: 160px; height: 20px;"></div>
+        <div class="platform" style="left: 530px; top: 60px; width: 180px; height: 20px;"></div>
+        
+        <div class="carrot" style="left: 230px; top: 310px;"></div>
+        <div class="carrot" style="left: 170px; top: 130px;"></div>
+        <div class="carrot" style="left: 280px; top: 130px;"></div>
+        <div class="carrot" style="left: 450px; top: 200px;"></div>
+        <div class="carrot" style="left: 540px; top: 270px;"></div>
+        <div class="carrot" style="left: 350px; top: 60px;"></div>
+        <div class="carrot" style="left: 560px; top: 20px;"></div>
+
+        <div class="zombie" style="left: 260px; top: 360px;"></div>
+        <div class="zombie" style="left: 170px; top: 150px;"></div>
+
+        <div class="carrotcake" style="left: 650px; top: 25px;"></div>
+
+        <div id="message"></div>
+    </div>
+
+    <script src="game.js" defer></script>
+    <p>AI Character Modeling Note: I had AI improve the character models to replace the simplistic placeholders
+        that I had for the player sprites previously. I did also get help with the movement  mechanics
+        because I was struggling to find a way to smoothly impliment the movement into the game.
+    </p>
+
+</body>
+</html>
