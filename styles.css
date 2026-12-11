@@ -9,8 +9,8 @@ body {
 
 p {
     max-width: 800px;
+    margin: 20px auto;
     text-align: center;
-    margin-left: 175px;
 }
 
 h1 {
