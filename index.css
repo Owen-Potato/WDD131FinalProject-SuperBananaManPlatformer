@@ -75,3 +75,24 @@ th {
 #gamelink:hover {
     background-color: #bc6c25;
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+    h1 {
+        font-size: 2.2rem;
+    }
+    .explaination {
+        font-size: 1rem;
+    }
+    section {
+        padding: 12px 14px;
+    }
+    th {
+        width: 50%;
+    }
+    #indexbutton {
+        font-size: 1.2rem;
+    }
+}

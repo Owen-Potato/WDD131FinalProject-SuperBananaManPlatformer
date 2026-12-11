@@ -1,10 +1,16 @@
 body {
     background-color: #9bf2ff;
-    color: #f4efe6;
+    color: #000000;
     font-family: "Courier New", monospace;
     text-align: center;
     margin: 0;
     padding: 20px;
+}
+
+p {
+    max-width: 800px;
+    text-align: center;
+    margin-left: 175px;
 }
 
 h1 {
@@ -16,7 +22,7 @@ h1 {
     text-align: left;
     width: 800px;
     margin: 0 auto 10px auto;
-    color: #f7d38a;
+    color: #000000;
 }
 
 #top {
@@ -32,14 +38,14 @@ h1 {
 #tryagainbutton {
     font-size: 1rem;
     padding: 6px 14px;
-    background-color: #f2b632;
+    background-color: #0f4bd6;
     border: none;
     border-radius: 4px;
     cursor: pointer;
 }
 
 #tryagainbutton:hover {
-    background-color: #ffd15c;
+    background-color: #5ce9ff;
 }
 
 #game {
@@ -48,13 +54,13 @@ h1 {
     height: 450px;
     margin: 0 auto;
     overflow: hidden;
-    border: 4px solid #f4efe6;
-    background: #53b2e9;
+    border: 4px solid #ffffff;
+    background: #65c2f8;
 }
 
 .platform {
     position: absolute;
-    background-color: #55b05a;
+    background-color: #40b546;
 }
 
 /* I did get help with this section to make my sprites look more how I wanted them to look */
@@ -139,6 +145,29 @@ h1 {
     width: 100%;
     font-size: 2.5rem;
     font-weight: bold;
-    color: white;
-    text-shadow: 3px 3px 0 #1f2a44;
+    color: rgb(0, 0, 0);
+}
+
+@media (max-width: 840px) {
+    #indexbutton, #top, #game {
+        zoom: 0.9;
+    }
+}
+
+@media (max-width: 640px) {
+    #indexbutton, #top, #game {
+        zoom: 0.65;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #indexbutton, #top, #game {
+        zoom: 0.4;
+    }
+    h1 {
+        font-size: 1.2rem;
+    }
 }
